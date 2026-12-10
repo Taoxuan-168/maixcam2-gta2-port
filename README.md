@@ -1,5 +1,10 @@
 # GTA 2 运行环境 for MaixCAM2
 
+<p align="center">
+  <img src="images/gta2-gameplay.png" alt="GTA 2 running on MaixCAM2" width="49%">
+  <img src="images/gta2-menu.png" alt="GTA 2 main menu" width="49%">
+</p>
+
 这是一个已经完成 MaixCAM2 实机验证的 GTA 2 运行包。
 
 游戏使用社区反编译的 `gta2_re` 代码，以原生 AArch64 程序运行。图形通过 Mesa llvmpipe 的 OpenGL ES 后端渲染，画面再由网页服务传给电脑浏览器，键盘输入会回传到设备上的游戏进程。
@@ -10,6 +15,10 @@
 
 ```text
 maixcam2-gta2-port/
+├── README.md
+├── images/
+│   ├── gta2-gameplay.png
+│   └── gta2-menu.png
 ├── install.sh
 └── runtime.tar.gz
 ```
